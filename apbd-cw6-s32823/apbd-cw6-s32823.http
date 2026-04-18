@@ -1,0 +1,6 @@
+@apbd_cw6_s32823_HostAddress = http://localhost:5170
+
+GET {{apbd_cw6_s32823_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
